@@ -1,12 +1,16 @@
-# React + Vite
+# React Stepper
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React application that demonstrates step-based navigation using tabs.  
+Users can switch between three steps by clicking on tabs, and the content updates instantly without page reload.
 
-Currently, two official plugins are available:
+# Features
+- Navigation between 3 steps (tabs)
+- Click-based step switching
+- Instant UI update using React state
+- Clean and simple component structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Tech Stack
+Core: React 18
+State Management: React useState (Functional updates)
+Data Handling: Dynamic array mapping and indexing
+Styling: CSS Modules / Flexbox
